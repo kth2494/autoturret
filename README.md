@@ -7,4 +7,4 @@ FTC BIOBUZZ 터렛 자동조준 + 슈터 RPM 학습 (`AutoShooter.java`).
 - Pinpoint heading으로 로봇이 돌아도 CELL 방향 유지
 - Pedro Pathing 오토 연결은 [autopedro Visualizer](https://github.com/kth2494/Visualizer)의 `robot/` 참고
 - FTC SDK 12 필요
-https://claude.ai/artifact/P7SaBrGMZd8Vh3Z5rEi1NF#2d2c5e92-694c
+- 가이드: https://claude.ai/artifact/P7SaBrGMZd8Vh3Z5rEi1NF#2d2c5e92-694c
